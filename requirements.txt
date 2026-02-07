@@ -1,0 +1,10 @@
+openai
+anthropic
+python-dotenv
+fastapi
+redis
+pydantic
+httpx
+uvicorn
+pytest
+pytest-asyncio
